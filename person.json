@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Amina",
+    "surname": "Dauylbaeva",
+    "age": 18,
+    "city": "Astana"
+  },
+  {
+    "id": 2,
+    "name": "John",
+    "surname": "Smith",
+    "age": 28,
+    "city": "New York"
+  },
+  {
+    "id": 3,
+    "name": "Akira",
+    "surname": "Tanaka",
+    "age": 32,
+    "city": "Tokyo"
+  },
+  {
+    "id": 4,
+    "name": "Laura",
+    "surname": "Gonzalez",
+    "age": 25,
+    "city": "Madrid"
+  }
+]
